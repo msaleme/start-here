@@ -80,8 +80,8 @@ An open-source framework that sends real adversarial payloads over the wire and 
 
 **[red-team-blue-team-agent-fabric](https://github.com/msaleme/red-team-blue-team-agent-fabric)** — adversarial agent-security test harness with AIUC-1 test mappings and JSON audit reports.
 
-- **Current release:** v4.36.0 — **680 tests across 50 test-bearing modules**.
-- **GitHub Action:** `uses: msaleme/red-team-blue-team-agent-fabric@v4.36.0`
+- **Current release:** v4.36.1 — **680 tests across 50 test-bearing modules**.
+- **GitHub Action:** `uses: msaleme/red-team-blue-team-agent-fabric@v4.36.1`
 - **MCP server mode:** any AI agent can invoke the tests directly.
 - **AIUC-1 crosswalk:** maps to the testable certification requirements — [see the mapping](https://github.com/msaleme/red-team-blue-team-agent-fabric#aiuc-1-pre-certification-crosswalk).
 - **Outside reproduction:** the released no-surface claim (no PASS or FAIL from a target that never answered) was reproduced by an independent party using our code, with their own targets and result parser: first against v4.25.0, then retested on v4.26.0 across nine target shapes with zero mismatches ([#622](https://github.com/msaleme/red-team-blue-team-agent-fabric/issues/622)). That is external execution of the published harness, not an independent implementation, review or certification. Open invitation to reproduce: [Discussion #619](https://github.com/msaleme/red-team-blue-team-agent-fabric/discussions/619).
