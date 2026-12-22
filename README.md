@@ -26,11 +26,13 @@ Across 30 years of enterprise architecture — production integration across Oil
 Four inspectable proofs, one per workstream:
 
 1. **Read the argument** — the Enterprise Agent Architecture series, the case for a fifth architecture domain: [cognitivethoughtengine.com/eaa](https://cognitivethoughtengine.com/eaa?utm_source=github&utm_medium=readme&utm_campaign=start_here) (Parts 0–4, complete).
-2. **Run the evaluation** — send adversarial protocol traffic at an agent endpoint and grade what breaks:
+2. **Run the evaluation** — send adversarial protocol traffic at a deliberately weak agent that ships in the package, and grade what breaks:
    ```bash
    pip install agent-security-harness
-   agent-security test mcp --url http://your-server
+   agent-security-mock-a2a --vulnerable --port 8404 &
+   agent-security test a2a --url http://localhost:8404
    ```
+   Expect failures: this target is weak on purpose. To test your own MCP server: `agent-security test mcp --url <your-server-url>`.
 3. **Inspect the governance** — the runtime WHY-layer, including cross-session risk composition: `pip install constitutional-agent`. Live gate states, agent activity, and audit evidence: [cognitivethoughtengine.com/eaa](https://cognitivethoughtengine.com/eaa?utm_source=github&utm_medium=readme&utm_campaign=start_here).
 4. **Assess an experiment claim** — apply a declared experiment contract to retained trial evidence:
    ```bash
